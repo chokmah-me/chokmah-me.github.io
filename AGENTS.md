@@ -1,6 +1,6 @@
 # AGENTS.md — chokmah-me.github.io
 
-Public site for Chokmah LLC. Live at chokmah.me. Vanilla HTML/CSS (Tailwind via CDN). GitHub Pages deploys from `main`.
+Public site for Chokmah LLC. Live at chokmah.me. Vanilla HTML/CSS. Production is Cloudflare Pages (`yehuditam` / `chokmah-me-github-io`); GitHub Pages from `main` is a mirror.
 
 ## Commands
 

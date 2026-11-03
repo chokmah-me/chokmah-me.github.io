@@ -4,16 +4,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository Overview
 
-This is a GitHub Pages static website for Chokmah LLC (chokmah.me), a professional services company specializing in cybersecurity and AI engineering solutions. The site is built with vanilla HTML/CSS using Tailwind CSS for styling.
+This is the public site for Chokmah LLC (chokmah.me). Vanilla HTML/CSS. **Production is Cloudflare Pages** (`wrangler pages deploy . --project-name=chokmah-me-github-io --branch=main --profile yehuditam`). GitHub Pages from `main` is a mirror only.
 
 ## Site Architecture
 
 ### Core Pages Structure
-- **index.html** - Main landing page featuring services, company background, and contact information
+- **index.html** - Homepage: two-lane practice map (Industrial & FuSA | AI custody), two short proof blocks (Governed Capability, NERC-CIP/OSCAL), depth essays, manifesto, About, FAQ, contact. Capacity is stated once above the proof blocks.
 - **theme.html** - Brand color palette reference and Tailwind config documentation
 
 ### Demoted pages (not linked from nav/homepage as of 2026-09-14)
-- **training/index.html**, **training/secure-sdlc-ai/index.html**, **ai-ciso-training/index.html**, **cloud-security-intro/index.html** — detailed course/curriculum pages from a training offering that was never actually delivered. Demoted to a single low-key "training available on inquiry" mention on the homepage (see `#ai-services`); removed from `sitemap.xml`, the homepage training-grid, and the JSON-LD `hasOfferCatalog`. The files themselves are left in place and still reachable by direct URL (not deleted, not redirected) so existing links don't 404, but their curriculum/edition content should not be treated as current or actively maintained. Don't re-link them from index.html or CLAUDE.md instructions below without checking with the user first — this was a deliberate business decision, not an oversight.
+- **training/index.html**, **training/secure-sdlc-ai/index.html**, **ai-ciso-training/index.html**, **cloud-security-intro/index.html** — detailed course/curriculum pages from a training offering that was never actually delivered. Demoted to a single low-key "training available on inquiry" mention on the homepage (practice-map note plus `#ai-services`); keep out of `sitemap.xml`, nav, and the JSON-LD `hasOfferCatalog`. The files themselves are left in place and still reachable by direct URL (not deleted, not redirected) so existing links don't 404, but their curriculum/edition content should not be treated as current or actively maintained. Don't re-link them from index.html or CLAUDE.md instructions below without checking with the user first — this was a deliberate business decision, not an oversight.
 
 ### Key Design Elements
 - **Color Scheme** (Sovereign Competence Theme):
@@ -24,8 +24,7 @@ This is a GitHub Pages static website for Chokmah LLC (chokmah.me), a profession
   - Titanium White (#f8fafc) - Primary text
   - Cadet Grey (#cbd5e1) - Secondary text
 
-- **CSS Framework**: Tailwind CSS via CDN
-- **Typography**: Inter font family (Google Fonts)
+- **CSS**: Homepage uses vanilla CSS in a `<style>` block (system UI fonts). `theme.html` still documents a Tailwind config snippet for the palette.
 - **Responsive**: Mobile-first design with breakpoints at 600px, 640px, 768px, 1024px
 
 ### SEO & Schema Markup
@@ -49,23 +48,25 @@ npx http-server -p 8000
 View at: http://localhost:8000
 
 ### Deployment
-This is a GitHub Pages site. Changes pushed to the `main` branch automatically deploy to https://chokmah.me
+Production apex is **Cloudflare Pages**, not GitHub Pages. Pin Wrangler profile **`yehuditam`**, project **`chokmah-me-github-io`**, deploy from this repo root (full tree). `git push origin main` updates the GitHub Pages **mirror** only.
 
-```bash
-# Standard deployment workflow
-git add .
-git commit -m "Description of changes"
+```powershell
+python "C:\Users\Elke Shayna\Documents\00Dev\chokmah-site-schema-operator\scripts\check_deploy_profile.py" --profile yehuditam --expect-project chokmah-me-github-io
+wrangler pages deploy . --project-name=chokmah-me-github-io --branch=main --profile yehuditam
 git push origin main
 ```
+
+Do not deploy from a subdirectory. Do not treat a green GitHub push as a live chokmah.me ship.
 
 ### Updating Content
 
 #### Modify Service Offerings
-Services are in `index.html` in multiple locations:
-1. **Quick Services Grid** (lines ~227-246): Two-column grid with emoji icons for compact overview
-2. **Detailed Services Section**: Full descriptions within the `<section>` containing "Core Service Offerings". Each service uses `<h3>` for titles.
+Homepage IA (do not recreate the old emoji catalog):
+1. **Practice map** (`.lane-map`): short phrases linking to in-page `#` essays. Two lanes only.
+2. **Proof blocks**: `#governed-capability` and `#oscal-toolkit` — short, not co-heroes.
+3. **Depth essays**: `#ai-services` and `#industrial` (plus manifesto / About / FAQ).
 
-When updating services, maintain consistency between both locations.
+When adding a service, update the map item, the essay (with a stable `id`), and JSON-LD `hasOfferCatalog` together. Do not add a third catalog list.
 
 #### Training pages
 Demoted as of 2026-09-14 (see "Demoted pages" above) — not actively maintained. If the user asks to revive the training offering, treat it as reinstating a service, not a routine content update: re-add to sitemap.xml, homepage, and JSON-LD offer catalog deliberately.
@@ -79,8 +80,8 @@ Demoted as of 2026-09-14 (see "Demoted pages" above) — not actively maintained
 
 #### Update Sitemap
 Edit `sitemap.xml` when adding/removing pages. Current structure:
-- Main pages: priority 1.0 (homepage), 0.9 (research hub)
-- Training pages are intentionally excluded (see "Demoted pages" above)
+- Main pages: priority 1.0 (homepage), 0.9 (research hub, expert-witness)
+- Training pages (`training/`, `ai-ciso-training/`, `cloud-security-intro/`) are intentionally excluded (see "Demoted pages" above)
 - Only includes direct site pages (not external GitHub repositories)
 - Update `<lastmod>` dates in YYYY-MM-DD format when making content changes
 
@@ -97,21 +98,21 @@ Currently allows general crawling with no bot-specific blocks (disallows only `/
 ### Brand Consistency
 - Always use the official color palette defined in `theme.html`
 - Maintain the dark-mode-first aesthetic
-- Keep typography limited to Inter font family or system fallbacks
+- Keep typography limited to the homepage system UI stack or theme.html fallbacks
 - Preserve the structured, card-based layout pattern
 
 ### Technical Standards
 - **No build process**: Keep vanilla HTML/CSS for simplicity
-- **CDN dependencies only**: Tailwind CSS and Google Fonts via CDN
+- **No required CDN on the homepage**: critical CSS is inline; do not reintroduce Tailwind/Inter on `index.html` without an explicit request
 - **Inline styles preferred**: Keep critical CSS in `<style>` blocks for performance
 - **Minimal JavaScript**: Only essential interactivity (expand/collapse, copy email)
 
 ### UI Components & Interactive Elements
 
 **Homepage (index.html)**:
-- **GitHub Button Style** (`.github-btn`): Pill-shaped buttons with hover effects for repository links
-- **Quick Services Grid**: Responsive two-column grid (collapses to single column on mobile)
-- **Card Components**: Slate armor background with subtle borders and hover effects
+- **GitHub Button Style** (`.github-btn`): Pill-shaped buttons; `.book` is the filled primary CTA
+- **Practice map** (`.lane-map`): two columns, stacks at 600px; no emojis in the map
+- **Card Components**: Slate armor background with subtle borders
 - **CTA Buttons**: Amber-colored with glow effects on hover
 
 **Training Page (ai-ciso-training/index.html)**:
@@ -149,7 +150,7 @@ When updating the GitHub Portfolio section in README.md:
 
 ### Domain & Contact
 - **Primary domain**: chokmah.me (configured in CNAME file)
-- **GitHub Pages**: chokmah-me.github.io redirects to chokmah.me
+- **GitHub Pages**: chokmah-me.github.io is the mirror; apex chokmah.me is Cloudflare Pages
 - **Email**: info@chokmah.me (public-facing contact in schema markup and UI)
 - **Email Implementation**: Contact forms use `mailto:info@chokmah.me` with pre-filled subject lines and fallback copy-to-clipboard functionality
 
