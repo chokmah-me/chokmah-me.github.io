@@ -243,26 +243,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Who leads Chokmah LLC?",
+          "name": "Who is the principal of Chokmah LLC?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Dr. Daniyel Yaacov Bilar is Principal of Chokmah LLC. ORCID: https://orcid.org/0000-0002-9040-6914."
+            "text": "Dr. Daniyel Yaacov Bilar. Federal Court SME for digital forensics and code analysis (Docket 09-11145, Bankr. E.D. La.). ORCID https://orcid.org/0000-0002-9040-6914. Background is under About the Principal."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the NERC-CIP to OSCAL toolkit?",
+          "name": "How do engagements start, and what capacity remains?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Chokmah LLC delivered (January 2026) an automated engine that converts unstructured NERC-CIP cybersecurity requirements into machine-readable OSCAL v1.1.2 component definitions with NIST SP 800-53 mapping, JAMA integration, and 27 automated tests."
+            "text": "A 30-minute Cal.com scoping call. Bring the system, the claim you need to defend, and who is allowed to say yes. Remaining advisory capacity for Q2 2026–Q1 2027 is about 5–8 hours per week, retained through February 2027."
           }
         },
         {
           "@type": "Question",
-          "name": "What advisory capacity remains available?",
+          "name": "Is governed capability a compliance certification?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "As stated on chokmah.me for the Q2 2026–Q1 2027 window: retained through February 2027 with about 5–8 hours per week of remaining capacity."
+            "text": "No. It is advisory and workshop practice that installs authority edges, evidence labels, independent review, and claim gates. It is not a certificate and not a claim that models never err."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does an in-system AI agent engagement produce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A scoped agent identity, a least-privilege boundary, and an audit log that can survive a federal record, in the same machine-readable style as Chokmah's OSCAL component definitions. Sending, buying, deleting, and compliance status stay human-gated."
           }
         },
         {
@@ -275,18 +283,10 @@
         },
         {
           "@type": "Question",
-          "name": "What is governed capability?",
+          "name": "Do you take expert-witness and technical investigation matters?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Governed capability is Chokmah's name for AI-assisted work under custody: authority edges, evidence boundaries, independent review, and claim gates that refuse false certainty. It is advisory and workshop practice, not a compliance certificate or a claim that models never err."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you help govern AI agents operating inside our systems?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Chokmah treats every AI agent as an insider requiring a scoped identity, least-privilege access, and full audit logging, expressed as machine-readable, independently checkable artifacts consistent with the firm's OSCAL-based traceability practice."
+            "text": "Yes, when the matter fits the federal-court qualification: computer security, digital forensics, code analysis, and related testimony or independent reports. Scope and docket notes are at https://chokmah.me/expert-witness/."
           }
         }
       ]
@@ -363,6 +363,20 @@
             color: var(--cadet-grey);
             max-width: 700px;
             margin: 0 auto;
+        }
+        .principal {
+            margin-top: 14px;
+            font-size: 0.95rem;
+            color: var(--titanium-white);
+            letter-spacing: 0.02em;
+        }
+        .principal a {
+            color: var(--active-amber);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .principal a:hover {
+            text-decoration: underline;
         }
         h2 {
             font-size: 1.6rem;
@@ -568,6 +582,54 @@
         .cta-button:hover {
             box-shadow: 0 0 15px rgba(245, 158, 11, 0.5);
         }
+        .faq-list details {
+            border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+            padding: 4px 0;
+        }
+        .faq-list details:first-of-type {
+            border-top: 1px solid rgba(148, 163, 184, 0.18);
+        }
+        .faq-list summary {
+            cursor: pointer;
+            list-style: none;
+            padding: 12px 0;
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: var(--titanium-white);
+        }
+        .faq-list summary::-webkit-details-marker {
+            display: none;
+        }
+        .faq-list summary::after {
+            content: "+";
+            float: right;
+            color: var(--signal-amber);
+            font-weight: 700;
+        }
+        .faq-list details[open] summary {
+            color: var(--active-amber);
+        }
+        .faq-list details[open] summary::after {
+            content: "–";
+        }
+        .faq-list details p {
+            margin: 0 0 14px;
+            color: var(--cadet-grey);
+        }
+        .manifesto-list {
+            list-style: none;
+            margin: 20px 0 0;
+        }
+        .manifesto-list li {
+            margin-bottom: 18px;
+            padding-left: 16px;
+            border-left: 2px solid var(--signal-amber);
+        }
+        .manifesto-list strong {
+            display: block;
+            color: var(--active-amber);
+            margin-bottom: 4px;
+        }
         @media (max-width: 600px) {
             .container { padding: 40px 20px; }
             h1 { font-size: 2rem; }
@@ -594,6 +656,7 @@
             <h1>Chokmah LLC</h1>
             <p class="tagline">Machine-Speed Defense. Sovereign-Grade Evidence.</p>
             <p class="sub-tagline">Chokmah is industrial cybersecurity, functional safety (FuSA), and AI engineering under one sovereign-grade practice. Every claim, cyber or FuSA, ships with a computationally checkable artifact, not an adjective.</p>
+            <p class="principal">Dr. Daniyel Yaacov Bilar · Principal · <a href="#about">Federal Court SME</a></p>
             
             <div style="margin-top: 25px; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
                 <a href="https://cal.com/chokmah-dyb/30min" target="_blank" rel="noopener" class="github-btn book">Book a 30-min call</a>
@@ -677,7 +740,7 @@
         
        
         <section id="ai-services">
-            <h2>Core service offerings (AI, security, training, expert witness)</h2>
+            <h2>AI custody, in depth</h2>
             <h3 id="agent-identity">Give AI agents an identity, not a blank check</h3>
             <p>An agent with standing access and no audit trail is an unmonitored insider. Chokmah extends its audit-first, OSCAL-based traceability practice to agent permissions and actions: a scoped identity, a least-privilege boundary, and a log that survives a federal audit, aligned to IEC 61508 / NIST 800-series requirements. See <a href="#governed-capability" style="color: var(--active-amber);">Governed Capability</a>.</p>
             <h3 id="continuous-verification">Design continuous verification programs (co-scaling)</h3>
@@ -694,7 +757,7 @@
             <p>Computer security, digital forensics, programming/code analysis, risk profiling, and log interpretation, via testimony, independent reports, and court-preparatory consulting under the docket qualification noted above.</p>
         </section>
         <section>
-    <h2 id="industrial">Industrial Safety Service Offerings</h2>
+    <h2 id="industrial">Plant and grid, in depth</h2>
     
     <h3 id="ot-ics">Defend OT/ICS control environments</h3>
     <p>Chokmah designs defense-in-depth for SCADA, DCS, and PLC environments using protocol-aware segmentation and <strong>IEC 62443</strong> practices so lateral movement inside critical segments is constrained without forcing unnecessary downtime.</p>
@@ -715,26 +778,18 @@
     </div>
 </section>
         <section id="manifesto">
-    <h2>Defining "Sovereign Grade" Competence</h2>
-    <p>We do not sell generic best practices. Chokmah engineers <strong>Sovereign Grade</strong> systems where every technical artifact is <strong>computationally true, legally defensible, and strategically unassailable.</strong></p>
-    
-    <h3 style="color: var(--active-amber); font-size: 1.1rem; margin-top: 25px;">1. Math-as-Truth (Spec-Driven Computation)</h3>
-    <p>We move security and project management away from opaque "red/green" checklists toward <strong>mathematical defensibility</strong>. By enforcing <strong>Spec-Driven Development</strong>, that is, architecting formal specifications (CUE, YAML, Markdown) <em>before</em> code generation; we ensure system logic is defined by rigorous constraints, not chatbot probability. We deliver "Impossibility Proofs" backed by dependency manifests and Monte Carlo simulations, quantifying risk abatement in dollars and weeks, not adjectives.</p>
-
-    <h3 style="color: var(--active-amber); font-size: 1.1rem; margin-top: 25px;">2. Radical Traceability ("Audit-First")</h3>
-    <p>Competence is only Sovereign Grade if it survives a high-stakes federal audit. We treat configuration management as a safety-critical path, mandating linear history and cryptographic signing to satisfy <strong>IEC 61508</strong>, <strong>UL 1998</strong>, and <strong>UL 5500</strong>. Hardened by <strong>NIST SP 800-series</strong> alignment, we transform daily logs into a Strategic Audit Trail that pre-answers the scrutiny of federal court experts.</p>
-
-    <h3 style="color: var(--active-amber); font-size: 1.1rem; margin-top: 25px;">3. Context Engineering</h3>
-    <p>We practice the architectural minimization of information waste. By structuring retrieval paths <em>before</em> the prompt layer, we trade "hallucination" for maximum clarity. We "buff" messy engineering signals into high-resolution executive narratives that leadership can act upon immediately without interpretation.</p>
-
-    <h3 style="color: var(--active-amber); font-size: 1.1rem; margin-top: 25px;">4. SME Force Multiplier</h3>
-    <p>We act as the "invisible architect" who makes leadership appear high-velocity and proactive. We frame technical implementation as <strong>Roadmap Protection</strong> and Cross-Functional Enablement, providing the sovereign technical foundation that allows leadership to focus on high-level stakeholder alignment and strategic execution. Cyber-physical convergence, OT/ICS, functional safety, and enterprise cyber under one practice, is not a pitch here. It is already how Chokmah operates.</p>
-
-    <h3 style="color: var(--active-amber); font-size: 1.1rem; margin-top: 25px;">5. Supply Chain Autonomy ("Black-Box-Elimination")</h3>
-    <p>We maintain a relentless bias toward provable transparency. We identify "binary blobs" or proprietary backdoors as disqualifying risks, pivoting to auditable, open-source solutions to eliminate vendor-managed opacity. Sovereign competence means maintaining <strong>full Software Bill of Materials (SBOM) transparency</strong>; your security posture should never rely on unverified vendor claims.</p>
+    <h2>Sovereign grade, in five lines</h2>
+    <p>Every artifact should be computationally checkable, legally defensible, and hard to hand-wave. The five working rules:</p>
+    <ul class="manifesto-list">
+        <li><strong>Math-as-truth</strong> Specs (CUE, YAML, Markdown) before generation. Constraints, not chatbot probability. Risk in dollars and weeks when a simulation actually ran.</li>
+        <li><strong>Audit-first</strong> Linear history and signing that can survive IEC 61508, UL 1998/5500, and NIST 800-series scrutiny. Logs that pre-answer a federal record.</li>
+        <li><strong>Context engineering</strong> Retrieval and rules before the prompt layer, so the window carries less noise and leadership gets a signal they can act on.</li>
+        <li><strong>SME force multiplier</strong> The principal stays on the claim. OT/ICS, FuSA, and enterprise cyber are already one practice, not a convergence pitch.</li>
+        <li><strong>No black boxes</strong> Opaque blobs and unverified vendor claims are disqualifying. SBOM-level transparency, or the work does not ship as sovereign grade.</li>
+    </ul>
 </section>
         <section>
-    <h2>About the Principal</h2>
+    <h2 id="about">About the Principal</h2>
     <p><strong>Dr. Daniyel Yaacov Bilar</strong> brings over 20 years of sovereign-grade operational, research, and academic experience to every engagement:</p>
     <ul>
         <li>
@@ -765,19 +820,33 @@
 </section>
 
         <section id="faq" class="card" style="margin-bottom: 40px;" aria-labelledby="faq-heading">
-            <h2 id="faq-heading" style="margin-top: 0;">Frequently asked questions</h2>
-            <h3 style="font-size: 1.05rem;">Who leads Chokmah LLC?</h3>
-            <p>Dr. Daniyel Yaacov Bilar is Principal of Chokmah LLC. ORCID: <a href="https://orcid.org/0000-0002-9040-6914" style="color: var(--active-amber);">https://orcid.org/0000-0002-9040-6914</a>.</p>
-            <h3 style="font-size: 1.05rem;">What is the NERC-CIP to OSCAL toolkit?</h3>
-            <p>An automated engine (delivered January 2026) that converts unstructured NERC-CIP requirements into OSCAL v1.1.2 component definitions with NIST SP 800-53 mapping, JAMA integration, and 27 automated tests.</p>
-            <h3 style="font-size: 1.05rem;">What advisory capacity remains available?</h3>
-            <p>As stated for Q2 2026–Q1 2027: retained through February 2027 with about 5–8 hours per week remaining.</p>
-            <h3 style="font-size: 1.05rem;">Where are research publications listed?</h3>
-            <p>At <a href="/research/" style="color: var(--active-amber);">https://chokmah.me/research/</a> with Zenodo DOIs (OSF mirrors).</p>
-            <h3 style="font-size: 1.05rem;">What is governed capability?</h3>
-            <p>Governed capability is Chokmah’s name for AI-assisted work under custody: authority edges, evidence boundaries, independent review, and claim gates that refuse false certainty. It is advisory and workshop practice, not a compliance certificate or a claim that models never err. See <a href="#governed-capability" style="color: var(--active-amber);">Governed Capability</a>.</p>
-            <h3 style="font-size: 1.05rem;">Do you help govern AI agents operating inside our systems?</h3>
-            <p>Yes. We treat every agent as an insider requiring identity, least-privilege access, and audit logging, expressed the same way we express NERC-CIP/OSCAL component definitions: machine-readable and independently checkable.</p>
+            <h2 id="faq-heading" style="margin-top: 0;">Questions the page has not already answered</h2>
+            <div class="faq-list">
+                <details>
+                    <summary>Who is the principal of Chokmah LLC?</summary>
+                    <p>Dr. Daniyel Yaacov Bilar. Federal Court SME for digital forensics and code analysis (Docket 09-11145, Bankr. E.D. La.). ORCID: <a href="https://orcid.org/0000-0002-9040-6914" style="color: var(--active-amber);">0000-0002-9040-6914</a>. Background is under About the Principal.</p>
+                </details>
+                <details>
+                    <summary>How do engagements start, and what capacity remains?</summary>
+                    <p>A 30-minute Cal.com scoping call. Bring the system, the claim you need to defend, and who is allowed to say yes. Remaining advisory capacity for Q2 2026–Q1 2027 is about 5–8 hours per week, retained through February 2027.</p>
+                </details>
+                <details>
+                    <summary>Is governed capability a compliance certification?</summary>
+                    <p>No. It is advisory and workshop practice that installs authority edges, evidence labels, independent review, and claim gates. It is not a certificate and not a claim that models never err. See <a href="#governed-capability" style="color: var(--active-amber);">Governed Capability</a>.</p>
+                </details>
+                <details>
+                    <summary>What does an in-system AI agent engagement produce?</summary>
+                    <p>A scoped agent identity, a least-privilege boundary, and an audit log that can survive a federal record, in the same machine-readable style as Chokmah's OSCAL component definitions. Sending, buying, deleting, and compliance status stay human-gated.</p>
+                </details>
+                <details>
+                    <summary>Where are Chokmah research publications listed?</summary>
+                    <p>At <a href="/research/" style="color: var(--active-amber);">chokmah.me/research</a> with Zenodo DOIs (OSF mirrors).</p>
+                </details>
+                <details>
+                    <summary>Do you take expert-witness and technical investigation matters?</summary>
+                    <p>Yes, when the matter fits the federal-court qualification: computer security, digital forensics, code analysis, and related testimony or independent reports. Scope and docket notes are on the <a href="/expert-witness/" style="color: var(--active-amber);">expert-witness page</a>.</p>
+                </details>
+            </div>
         </section>
 
         <section class="contact card" style="border-top: 1px solid var(--slate-armor); background-color: transparent;">
