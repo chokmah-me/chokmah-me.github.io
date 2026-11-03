@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="receipt-title receipt-desc">
+  <title id="receipt-title">Chokmah claim-gate receipt</title>
+  <desc id="receipt-desc">Schematic intake log. Unverified work is blocked. The gate stays held until a check actually runs.</desc>
+  <rect width="640" height="300" fill="#0f172a"/>
+  <rect x="16" y="16" width="608" height="268" fill="#1e293b" stroke="#d97706" stroke-width="2"/>
+  <rect x="16" y="16" width="8" height="268" fill="#f59e0b"/>
+  <text x="40" y="48" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2">CHOKMAH · CLAIM GATE</text>
+  <text x="600" y="48" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">SCHEMATIC</text>
+  <line x1="40" y1="62" x2="600" y2="62" stroke="#334155" stroke-width="1"/>
+  <text x="40" y="92" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">INTAKE</text>
+  <text x="600" y="92" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" text-anchor="end">UNVERIFIED</text>
+  <text x="40" y="122" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">ACTION</text>
+  <text x="600" y="122" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" text-anchor="end">BLOCKED AT INTAKE</text>
+  <text x="40" y="152" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">REVIEW</text>
+  <text x="600" y="152" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" text-anchor="end">REVIEWER DISAGREES</text>
+  <text x="40" y="182" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">CHECK</text>
+  <text x="600" y="182" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" text-anchor="end">NO RUN</text>
+  <text x="40" y="212" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">GATE</text>
+  <text x="600" y="212" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" text-anchor="end">HELD</text>
+  <line x1="40" y1="230" x2="600" y2="230" stroke="#334155" stroke-width="1"/>
+  <text x="40" y="258" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-style="italic">That block wasn&apos;t a bug. That was the product.</text>
+</svg>

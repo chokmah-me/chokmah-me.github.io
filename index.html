@@ -42,7 +42,7 @@
       "@type": "WebPage",
       "@id": "https://chokmah.me/#webpage",
       "url": "https://chokmah.me/",
-      "name": "Chokmah LLC – Industrial Cybersecurity, Functional Safety (FuSA) & AI Solutions",
+      "name": "Chokmah LLC",
       "isPartOf": { "@id": "https://chokmah.me/#website" },
       "about": { "@id": "https://chokmah.me/#organization" },
       "mainEntity": { "@id": "https://chokmah.me/#organization" },
@@ -328,9 +328,29 @@
             border-bottom: 1px solid var(--slate-armor);
         }
         h1 {
-            font-size: 2.4rem;
+            font-size: 2.6rem;
             margin-bottom: 10px;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.08em;
+            font-weight: 700;
+        }
+        .claim-receipt {
+            margin: 16px 0 20px;
+            background: var(--deep-anthracite);
+            border: 1px solid var(--signal-amber);
+            border-left-width: 4px;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .claim-receipt img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+        .claim-receipt figcaption {
+            font-size: 0.8rem;
+            color: var(--cadet-grey);
+            padding: 8px 12px 10px;
+            border-top: 1px solid rgba(148, 163, 184, 0.2);
         }
         .tagline {
             font-size: 1.2rem;
@@ -571,7 +591,7 @@
 <body>
     <div class="container">
        <header>
-            <h1>Chokmah LLC – Industrial Cybersecurity, Functional Safety (FuSA) & AI Solutions</h1>
+            <h1>Chokmah LLC</h1>
             <p class="tagline">Machine-Speed Defense. Sovereign-Grade Evidence.</p>
             <p class="sub-tagline">Chokmah is industrial cybersecurity, functional safety (FuSA), and AI engineering under one sovereign-grade practice. Every claim, cyber or FuSA, ships with a computationally checkable artifact, not an adjective.</p>
             
@@ -616,24 +636,11 @@
         <section id="governed-capability" class="card" style="border-left: 4px solid var(--active-amber);" aria-labelledby="governed-capability-heading">
             <h2 id="governed-capability-heading">Governed Capability</h2>
             <p class="tagline" style="font-size: 1.05rem; margin-bottom: 12px;">We don’t sell a smarter agent. We sell an agent that won’t pretend.</p>
+            <figure class="claim-receipt">
+                <img src="/assets/claim-gate-receipt.svg" width="640" height="300" alt="Schematic claim-gate receipt: intake unverified, action blocked at intake, reviewer disagrees, check has no run, gate held.">
+                <figcaption>Schematic, not a client log. The gate stays held until a check actually ran.</figcaption>
+            </figure>
             <p>Chokmah sells <strong>governed capability</strong>: AI-assisted workflows with <strong>authority edges</strong>, <strong>evidence boundaries</strong>, <strong>independent review</strong>, and <strong>claim gates</strong>. If it wasn’t verified, we will not dress it up as verified. Advisory and workshop practice, <strong>not</strong> a compliance certificate.</p>
-            <div class="proof-points">
-                <div>
-                    <div class="proof-label">Authority edges</div>
-                    <p style="margin: 0; font-size: 0.92rem; color: var(--titanium-white);">Draft and prepare inside the request. Sending, buying, deleting, and compliance status stay human-gated.</p>
-                </div>
-                <div>
-                    <div class="proof-label">Evidence boundaries</div>
-                    <p style="margin: 0; font-size: 0.92rem; color: var(--titanium-white);">Observed, inferred, and unverified stay labeled. No costume certainty for the board packet.</p>
-                </div>
-                <div>
-                    <div class="proof-label">Review + claim gates</div>
-                    <p style="margin: 0; font-size: 0.92rem; color: var(--titanium-white);">Independent critique and executable checks where numbers matter. Green only when the check actually ran.</p>
-                </div>
-            </div>
-            <p style="font-size: 0.95rem; border-left: 2px solid var(--active-amber); padding-left: 15px; margin: 16px 0 20px;">
-                <em>That block wasn’t a bug. That was the product.</em>
-            </p>
             <div class="cta-row">
                 <a href="https://cal.com/chokmah-dyb/30min" target="_blank" rel="noopener" class="cta-button">Book a 30-min scoping call</a>
                 <a href="mailto:info@chokmah.me?subject=Inquiry%3A%20Governed%20Capability&body=Hi%20dyb%2C%0D%0A%0D%0AI%27d%20like%20to%20discuss%20governed%20capability%20for%20our%20AI-assisted%20work.%0D%0A%0D%0AContext%3A%0D%0A" class="cta-button secondary">Email info@chokmah.me</a>
