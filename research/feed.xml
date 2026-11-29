@@ -11,7 +11,7 @@
     <link href="https://chokmah.me/research/what-would-settle-leakage-attribution-willow-23452623/"/>
     <id>https://doi.org/10.5281/zenodo.23455661</id>
     <updated>2026-10-18T12:00:00Z</updated>
-    <summary>A reading of the grafted-code memory gap on Willow. Leakage stays the likely main cause and is not ablated. The published v1 ratio is 6.6, inside 6.2 to 7.1. No 2 by 2 arm has been run. Cite concept DOI 10.5281/zenodo.23452622 for the always-latest PDF.</summary>
+    <summary>A reading of the grafted-code memory gap on Willow. Leakage stays the likely main cause and is not ablated. The published v1 ratio is 6.6, inside 6.2 to 7.1. Close a reading below 2. Count a run only if same-run arm B clears 3. No 2 by 2 arm has been run. Cite concept DOI 10.5281/zenodo.23452622 for the always-latest PDF.</summary>
   </entry>
   <entry>
     <title>willow-follow-up-note: leakage hybrid simulator and figure script</title>
@@ -257,13 +257,6 @@
     <id>https://doi.org/10.5281/zenodo.19651958</id>
     <updated>2026-04-19T00:00:00Z</updated>
     <summary>Commentary on Google&#x27;s OTOC experiments on a 65-qubit processor: correlated noise that independent-error benchmarks miss, and what correlator &#x27;stethoscopes&#x27; change about device characterization.</summary>
-  </entry>
-  <entry>
-    <title>Quantum-Safe Migration Playbook (Strategic &amp; Operational Guide)</title>
-    <link href="https://chokmah.me/research/quantum-safe-migration-playbook-strategic-operational-guide-19655682/"/>
-    <id>https://doi.org/10.5281/zenodo.19655682</id>
-    <updated>2026-04-19T00:00:00Z</updated>
-    <summary>Historical v1.2.0 of the Type D PQC migration knowledge base (superseded). Prefer concept DOI 10.5281/zenodo.19655681 for the always-latest edition; current version is 10.5281/zenodo.23347471.</summary>
   </entry>
   <entry>
     <title>Launcher Attrition Dominates Command Architecture: Agent-Based Analysis of IRGC Missile C2 Degradation in the 2026 Iran War</title>

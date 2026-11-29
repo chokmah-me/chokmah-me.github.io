@@ -48,7 +48,7 @@
       "mainEntity": { "@id": "https://chokmah.me/#organization" },
       "hasPart": { "@id": "https://chokmah.me/#faq" },
       "description": "Expert industrial cybersecurity, FuSA oversight, governed AI capability, and AI engineering services by a Federal Court SME.",
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-11-29",
       "inLanguage": "en-US"
     },
     {
@@ -101,12 +101,6 @@
             "@type": "Offer",
             "@id": "https://chokmah.me/#offer-advisory",
             "name": "Scientific & Technical Consulting",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": "350.00",
-              "priceCurrency": "USD",
-              "unitCode": "HUR"
-            },
             "itemOffered": {
               "@type": "Service",
               "@id": "https://chokmah.me/#service-advisory",
@@ -118,6 +112,7 @@
           {
             "@type": "Offer",
             "@id": "https://chokmah.me/#offer-industrial",
+            "url": "https://chokmah.me/#industrial",
             "itemOffered": {
               "@type": "Service",
               "@id": "https://chokmah.me/#service-industrial",
@@ -129,6 +124,7 @@
           {
             "@type": "Offer",
             "@id": "https://chokmah.me/#offer-regulatory",
+            "url": "https://chokmah.me/#oscal-toolkit",
             "itemOffered": {
               "@type": "Service",
               "@id": "https://chokmah.me/#service-regulatory",
@@ -140,7 +136,7 @@
           {
             "@type": "Offer",
             "@id": "https://chokmah.me/#offer-agent-governance",
-            "url": "https://chokmah.me/#ai-services",
+            "url": "https://chokmah.me/#agent-identity",
             "itemOffered": {
               "@type": "Service",
               "@id": "https://chokmah.me/#service-agent-governance",
@@ -152,7 +148,7 @@
           {
             "@type": "Offer",
             "@id": "https://chokmah.me/#offer-continuous-verification",
-            "url": "https://chokmah.me/#ai-services",
+            "url": "https://chokmah.me/#continuous-verification",
             "itemOffered": {
               "@type": "Service",
               "@id": "https://chokmah.me/#service-continuous-verification",
@@ -164,7 +160,7 @@
           {
             "@type": "Offer",
             "@id": "https://chokmah.me/#offer-memory-safe-migration",
-            "url": "https://chokmah.me/#industrial",
+            "url": "https://chokmah.me/#memory-safe",
             "itemOffered": {
               "@type": "Service",
               "@id": "https://chokmah.me/#service-memory-safe-migration",
@@ -184,6 +180,31 @@
               "description": "Advisory and private workshops that install governed AI capability: authority edges, evidence boundaries, independent review, and claim gates so AI-assisted work does not launder unverified claims into deliverables. Not a compliance certification.",
               "provider": { "@id": "https://chokmah.me/#organization" },
               "url": "https://chokmah.me/#governed-capability"
+            }
+          },
+          {
+            "@type": "Offer",
+            "@id": "https://chokmah.me/#offer-context-engineering",
+            "url": "https://chokmah.me/#context-engineering",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://chokmah.me/#service-context-engineering",
+              "name": "Context engineering",
+              "description": "Context engineering structures retrieval and rules before the prompt layer so models load less noise and reuse cacheable context.",
+              "provider": { "@id": "https://chokmah.me/#organization" }
+            }
+          },
+          {
+            "@type": "Offer",
+            "@id": "https://chokmah.me/#offer-expert-witness",
+            "url": "https://chokmah.me/expert-witness/",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://chokmah.me/#service-expert-witness",
+              "name": "Expert witness",
+              "description": "Computer security, digital forensics, programming/code analysis, risk profiling, and log interpretation, via testimony, independent reports, and court-preparatory consulting under the docket qualification noted above.",
+              "provider": { "@id": "https://chokmah.me/#organization" },
+              "url": "https://chokmah.me/expert-witness/"
             }
           }
         ]
@@ -246,7 +267,7 @@
           "name": "Who is the principal of Chokmah LLC?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Dr. Daniyel Yaacov Bilar. Federal Court SME for digital forensics and code analysis (Docket 09-11145, Bankr. E.D. La.). ORCID https://orcid.org/0000-0002-9040-6914. Background is under About the Principal."
+            "text": "Dr. Daniyel Yaacov Bilar. Federal Court SME for digital forensics and code analysis (Docket 09-11145, Bankr. E.D. La.). ORCID: 0000-0002-9040-6914. Background is under About the Principal."
           }
         },
         {
@@ -262,7 +283,7 @@
           "name": "Is governed capability a compliance certification?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It is advisory and workshop practice that installs authority edges, evidence labels, independent review, and claim gates. It is not a certificate and not a claim that models never err."
+            "text": "No. It is advisory and workshop practice that installs authority edges, evidence labels, independent review, and claim gates. It is not a certificate and not a claim that models never err. See Governed Capability."
           }
         },
         {
@@ -278,7 +299,7 @@
           "name": "Where are Chokmah research publications listed?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Preprints, datasets, and software are catalogued at https://chokmah.me/research/ with Zenodo DOIs, mirrored to OSF."
+            "text": "At chokmah.me/research with Zenodo DOIs (OSF mirrors)."
           }
         },
         {
@@ -286,7 +307,7 @@
           "name": "Do you take expert-witness and technical investigation matters?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, when the matter fits the federal-court qualification: computer security, digital forensics, code analysis, and related testimony or independent reports. Scope and docket notes are at https://chokmah.me/expert-witness/."
+            "text": "Yes, when the matter fits the federal-court qualification: computer security, digital forensics, code analysis, and related testimony or independent reports. Scope and docket notes are on the expert-witness page."
           }
         }
       ]
@@ -793,7 +814,7 @@
     <p><strong>Dr. Daniyel Yaacov Bilar</strong> brings over 20 years of sovereign-grade operational, research, and academic experience to every engagement:</p>
     <ul>
         <li>
-            <strong>CEO, Collaborative Dynamics Inc.</strong> – Devised the "Cognition-as-Utility" strategy, and leads high-margin digital product ecosystems.
+            <strong>CEO and Director, Collaborative Dynamics Inc. (Jan 2025 – Nov 2026).</strong> Ran the Cognition-as-Utility AI startup: operational turnaround, growth of the digital product ecosystem (Microsoft verified ISV and NVIDIA partner accounts), and an orderly handoff to the board’s interim successor.
         </li>
         <li>
             <strong>Former Senior Cybersecurity Engineer and Lead Analyst, Visa Inc.</strong> – Secured core systems and automated secure SDLC for a Fortune 500 fintech leader.
