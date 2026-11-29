@@ -16,9 +16,9 @@ Sovereign-grade competence in **cyber-physical defense**, **industrial cybersecu
 - **Private Training** — Occasional workshops on secure SDLC and AI-assisted engineering, available on inquiry
 - **Federal Court Expert Witness Services** — Recognized SME in computer security, forensics, and risk profiling
 
-### Current advisory availability (Q2 2026 – Q1 2027)
+### Advisory rate
 
-> **Capacity notice:** Retained through February 2027. 5-8 hours/week of remaining capacity available.
+Principal advisory is $350/hour.
 
 ### Book a diagnostics briefing
 
