@@ -16,10 +16,6 @@ Sovereign-grade competence in **cyber-physical defense**, **industrial cybersecu
 - **Private Training** — Occasional workshops on secure SDLC and AI-assisted engineering, available on inquiry
 - **Federal Court Expert Witness Services** — Recognized SME in computer security, forensics, and risk profiling
 
-### Advisory rate
-
-Principal advisory is $350/hour.
-
 ### Book a diagnostics briefing
 
 If you have a project or a case that fits this profile, kindly consider booking an initial 30-minute scoping call.
