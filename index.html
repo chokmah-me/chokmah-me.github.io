@@ -386,7 +386,8 @@
             font-size: 17px;
         }
         .container {
-            max-width: 900px;
+            width: 100%;
+            max-width: min(900px, 100%);
             margin: 0 auto;
             padding: 60px 30px;
         }
@@ -425,13 +426,71 @@
             font-size: 1.2rem;
             color: var(--active-amber);
             font-weight: 600;
-            margin-bottom: 8px;
+            margin: 0 auto 8px;
+            max-width: 22rem;
+            line-height: 1.35;
+            text-wrap: balance;
         }
-        .sub-tagline {
-            font-size: 1rem;
+        .domain-line {
+            font-size: 1.05rem;
+            color: var(--titanium-white);
+            width: 100%;
+            max-width: 38rem;
+            margin: 14px auto 0;
+            line-height: 1.45;
+        }
+        .standards {
+            width: 100%;
+            max-width: 40rem;
+            margin: 14px auto 0;
+            padding: 0;
+            list-style: none;
+            text-align: center;
+            line-height: 1.8;
+        }
+        .standards li {
+            display: inline;
+        }
+        .standards li + li::before {
+            content: " \00b7  ";
             color: var(--cadet-grey);
-            max-width: 700px;
-            margin: 0 auto;
+        }
+        .standards a {
+            color: var(--cadet-grey);
+            font-size: 0.82rem;
+            letter-spacing: 0.04em;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(203, 213, 225, 0.45);
+        }
+        .standards a:hover,
+        .standards a:focus-visible {
+            color: var(--active-amber);
+            border-bottom-color: var(--active-amber);
+        }
+        .standards a:focus-visible {
+            outline: 2px solid var(--active-amber);
+            outline-offset: 3px;
+        }
+        .banner-lede {
+            text-align: left;
+            width: 100%;
+            max-width: 38rem;
+            margin: 22px auto 0;
+        }
+        .banner-hook {
+            color: var(--titanium-white);
+            font-size: 1.35rem;
+            font-weight: 600;
+            line-height: 1.35;
+            max-width: min(28rem, 100%);
+            text-wrap: balance;
+        }
+        .banner-scope {
+            color: var(--cadet-grey);
+            font-size: 1rem;
+            line-height: 1.5;
+            margin-top: 12px;
+            text-wrap: pretty;
         }
         .principal {
             margin-top: 14px;
@@ -539,7 +598,7 @@
         }
         .lane-map {
             display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 20px 28px;
             margin-bottom: 12px;
         }
@@ -705,8 +764,10 @@
         @media (max-width: 600px) {
             .container { padding: 40px 20px; }
             h1 { font-size: 2rem; }
-            .tagline { font-size: 1.1rem; }
-            .sub-tagline { font-size: 0.95rem; }
+            .tagline { font-size: 1.05rem; max-width: 16rem; }
+            .domain-line { font-size: 1rem; }
+            .banner-hook { font-size: 1.2rem; }
+            .principal { padding-inline: 8px; }
             h2 { font-size: 1.4rem; margin-top: 40px; }
             h3 { font-size: 1.1rem; margin-top: 25px; }
             body { font-size: 16px; }
@@ -727,8 +788,18 @@
        <header>
             <h1>Chokmah LLC</h1>
             <p class="tagline">Machine-Speed Defense. Sovereign-Grade Evidence.</p>
-            <p class="sub-tagline">We don’t sell a smarter agent. We sell an agent that won’t pretend.</p>
-            <p class="sub-tagline">Expert investigation and claim replay for counsel; quantum-safe advisory and governed AI workflows for legal, crisis, and executive buyers. If a result has not been verified, we will not present it as verified.</p>
+            <p class="domain-line">Chokmah is industrial cybersecurity, functional safety (FuSA), and AI engineering under one sovereign-grade practice.</p>
+            <ul class="standards">
+                <li><a href="#ot-ics">IEC 62443</a></li>
+                <li><a href="#nerc-cip">NERC-CIP</a></li>
+                <li><a href="#nerc-cip">OSCAL v1.1.2</a></li>
+                <li><a href="#nerc-cip">NIST SP 800-53</a></li>
+                <li><a href="#fusa">IEC 61508</a></li>
+            </ul>
+            <div class="banner-lede">
+                <p class="banner-hook">We don’t sell a smarter agent. We sell an agent that won’t pretend.</p>
+                <p class="banner-scope">Expert investigation and claim replay for counsel; quantum-safe advisory and governed AI workflows for legal, crisis, and executive buyers. If a result has not been verified, we will not present it as verified.</p>
+            </div>
             <p class="principal">Dr. Daniyel Yaacov Bilar · Principal · <a href="#about">Federal Court SME</a></p>
             
             <div style="margin-top: 25px; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
