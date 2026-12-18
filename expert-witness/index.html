@@ -69,7 +69,17 @@
           "sameAs": [
             "https://github.com/chokmah-me",
             "https://dyb.mataroa.blog/"
-          ]
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "@id": "https://chokmah.me/expert-witness/#catalog",
+            "name": "Expert page price list",
+            "itemListElement": [
+              { "@id": "https://chokmah.me/#offer-expert-witness" },
+              { "@id": "https://chokmah.me/#offer-claim-replay" },
+              { "@id": "https://chokmah.me/#offer-quantum-safe" }
+            ]
+          }
         },
         {
           "@type": "Person",
@@ -79,6 +89,86 @@
           "url": "https://chokmah.me/",
           "sameAs": ["https://orcid.org/0000-0002-9040-6914"],
           "affiliation": { "@id": "https://chokmah.me/#organization" }
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://chokmah.me/#offer-expert-witness",
+          "url": "https://chokmah.me/expert-witness/",
+          "priceSpecification": [
+            {
+              "@type": "UnitPriceSpecification",
+              "price": "450.00",
+              "priceCurrency": "USD",
+              "unitCode": "HUR",
+              "name": "Review",
+              "unitText": "review"
+            },
+            {
+              "@type": "UnitPriceSpecification",
+              "price": "475.00",
+              "priceCurrency": "USD",
+              "unitCode": "HUR",
+              "name": "Deposition",
+              "unitText": "deposition"
+            },
+            {
+              "@type": "UnitPriceSpecification",
+              "price": "500.00",
+              "priceCurrency": "USD",
+              "unitCode": "HUR",
+              "name": "Trial",
+              "unitText": "trial"
+            },
+            {
+              "@type": "PriceSpecification",
+              "price": "3000.00",
+              "priceCurrency": "USD",
+              "name": "Non-refundable retainer",
+              "description": "Non-refundable."
+            },
+            {
+              "@type": "PriceSpecification",
+              "name": "Rush surcharge",
+              "description": "Plus 25% of the applicable hourly rate."
+            }
+          ],
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Expert witness and court-preparatory investigation",
+            "provider": { "@id": "https://chokmah.me/#organization" }
+          }
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://chokmah.me/#offer-claim-replay",
+          "url": "https://chokmah.me/#claim-replay",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": "2500.00",
+            "priceCurrency": "USD",
+            "name": "Pilot fee, one claim, 10 working days",
+            "description": "Flat fee. Not an hourly rate."
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Claim Replay Audit",
+            "provider": { "@id": "https://chokmah.me/#organization" }
+          }
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://chokmah.me/#offer-quantum-safe",
+          "url": "https://chokmah.me/#quantum-safe",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "name": "Fees on request",
+            "description": "No public price."
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Quantum-safe migration advisory",
+            "provider": { "@id": "https://chokmah.me/#organization" }
+          }
         }
       ]
     }

@@ -36,7 +36,7 @@
       "@id": "https://chokmah.me/#website",
       "url": "https://chokmah.me/",
       "name": "Chokmah LLC",
-      "description": "Sovereign Grade Competence in Cyber-Physical Defense & AI Solutions",
+      "description": "Chokmah LLC tests technical claims against frozen artifacts: expert witness and court-preparatory investigation, Claim Replay Audit, quantum-safe migration advisory, and governed capability for AI-assisted workflows. No verdict without its receipt.",
       "publisher": { "@id": "https://chokmah.me/#organization" },
       "inLanguage": "en-US"
     },
@@ -45,6 +45,7 @@
       "@id": "https://chokmah.me/#webpage",
       "url": "https://chokmah.me/",
       "name": "Chokmah LLC",
+      "headline": "Expert Witness, Claim Replay Audit, Quantum-Safe Advisory & Governed Capability | Chokmah LLC",
       "isPartOf": { "@id": "https://chokmah.me/#website" },
       "about": { "@id": "https://chokmah.me/#organization" },
       "mainEntity": { "@id": "https://chokmah.me/#organization" },
@@ -58,6 +59,7 @@
       "@id": "https://chokmah.me/#organization",
       "name": "Chokmah LLC",
       "legalName": "Chokmah LLC",
+      "description": "Chokmah is industrial cybersecurity, functional safety (FuSA), and AI engineering under one sovereign-grade practice.",
       "url": "https://chokmah.me/",
       "email": "info@chokmah.me",
       "sameAs": [
@@ -86,6 +88,7 @@
         "Secure SDLC",
         "Industrial Cybersecurity (OT/ICS)",
         "Functional Safety (FuSA)",
+        "IEC 61508",
         "Cyber-Physical Systems (CPS)",
         "Battery Energy Storage Safety (BESS)",
         "Critical Infrastructure Protection (NERC-CIP)",
@@ -109,6 +112,7 @@
                 "price": "450.00",
                 "priceCurrency": "USD",
                 "unitCode": "HUR",
+                "name": "Review",
                 "unitText": "review"
               },
               {
@@ -116,6 +120,7 @@
                 "price": "475.00",
                 "priceCurrency": "USD",
                 "unitCode": "HUR",
+                "name": "Deposition",
                 "unitText": "deposition"
               },
               {
@@ -123,6 +128,7 @@
                 "price": "500.00",
                 "priceCurrency": "USD",
                 "unitCode": "HUR",
+                "name": "Trial",
                 "unitText": "trial"
               },
               {
@@ -130,7 +136,12 @@
                 "price": "3000.00",
                 "priceCurrency": "USD",
                 "name": "Non-refundable retainer",
-                "description": "Rush work is plus 25%."
+                "description": "Non-refundable."
+              },
+              {
+                "@type": "PriceSpecification",
+                "name": "Rush surcharge",
+                "description": "Plus 25% of the applicable hourly rate."
               }
             ],
             "itemOffered": {
@@ -146,8 +157,13 @@
             "@type": "Offer",
             "@id": "https://chokmah.me/#offer-claim-replay",
             "url": "https://chokmah.me/#claim-replay",
-            "price": "2500.00",
-            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "price": "2500.00",
+              "priceCurrency": "USD",
+              "name": "Pilot fee, one claim, 10 working days",
+              "description": "Flat fee. Not an hourly rate."
+            },
             "itemOffered": {
               "@type": "Service",
               "@id": "https://chokmah.me/#service-claim-replay",
@@ -161,6 +177,11 @@
             "@type": "Offer",
             "@id": "https://chokmah.me/#offer-quantum-safe",
             "url": "https://chokmah.me/#quantum-safe",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "name": "Fees on request",
+              "description": "No public price."
+            },
             "itemOffered": {
               "@type": "Service",
               "@id": "https://chokmah.me/#service-quantum-safe",
@@ -174,6 +195,11 @@
             "@type": "Offer",
             "@id": "https://chokmah.me/#offer-governed-capability",
             "url": "https://chokmah.me/#governed-capability",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "name": "Fee on request",
+              "description": "No public price."
+            },
             "itemOffered": {
               "@type": "Service",
               "@id": "https://chokmah.me/#service-governed-capability",
@@ -295,7 +321,7 @@
       "worksFor": { "@id": "https://chokmah.me/#organization" }
     },
     {
-      "@type": "Dataset",
+      "@type": "SoftwareApplication",
       "@id": "https://chokmah.me/#oscal-toolkit",
       "name": "NERC-CIP to OSCAL Toolkit",
       "description": "Automated engine converting unstructured NERC-CIP requirements to OSCAL v1.1.2 component definitions with NIST SP 800-53 mapping, JAMA integration, and 27 automated tests (delivered January 2026).",
@@ -339,7 +365,7 @@
           "name": "What does an in-system AI agent engagement produce?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A scoped agent identity, a least-privilege boundary, and an audit log that can survive a federal record, in the same machine-readable style as Chokmah's OSCAL component definitions. Sending, buying, deleting, and compliance status stay human-gated."
+            "text": "A scoped agent identity, a least-privilege boundary, and an audit log that can survive a federal record. Sending, buying, deleting, and compliance status stay human-gated."
           }
         },
         {
@@ -483,7 +509,6 @@
             font-weight: 600;
             line-height: 1.35;
             max-width: min(28rem, 100%);
-            text-wrap: balance;
         }
         .banner-scope {
             color: var(--cadet-grey);
@@ -797,7 +822,7 @@
                 <li><a href="#fusa">IEC 61508</a></li>
             </ul>
             <div class="banner-lede">
-                <p class="banner-hook">We don’t sell a smarter agent. We sell an agent that won’t pretend.</p>
+                <p class="banner-hook">We don’t sell a smarter agent.<br>We sell an agent that won’t pretend.</p>
                 <p class="banner-scope">Expert investigation and claim replay for counsel; quantum-safe advisory and governed AI workflows for legal, crisis, and executive buyers. If a result has not been verified, we will not present it as verified.</p>
             </div>
             <p class="principal">Dr. Daniyel Yaacov Bilar · Principal · <a href="#about">Federal Court SME</a></p>
@@ -857,7 +882,7 @@
 
         <section id="governed-capability" class="card" style="border-left: 4px solid var(--active-amber);" aria-labelledby="governed-capability-heading">
             <h2 id="governed-capability-heading">Governed capability</h2>
-            <p class="tagline" style="font-size: 1.05rem; margin-bottom: 12px;">We don’t sell a smarter agent. We sell an agent that won’t pretend.</p>
+            <p class="tagline" style="font-size: 1.05rem; margin-bottom: 12px;">We don’t sell a smarter agent.<br>We sell an agent that won’t pretend.</p>
             <p>For executives putting AI into workflows where a confident wrong answer costs money, safety, or a court record. Chokmah designs governed capability for one selected workflow: authority edges (what the agent may do alone, what stays human-gated), evidence boundaries (what counts as verified), review independent of the agent under review (any external reviewer is identified in the engagement scope), and claim gates that stay held until the specified check has run and its result meets the stated release condition.</p>
             <p>Pilot unit: one consequential workflow, mapped end to end. Deliverables: authority-edge map, claim-gate design for that workflow, and a receipt specimen your team can run. Advisory and workshop practice, not a compliance certificate, and not a claim that models never err. Fee on request.</p>
             <p>A small public specimen of the same gate is the Hajek cautious-comprehension witness (<a href="https://github.com/chokmah-me/hajek-cautious-countermodel" style="color: var(--active-amber);">repository</a>, <a href="https://dyb.mataroa.blog/blog/replaying-hajeks-cautious-comprehension-escape-an-explicit-checked-witness/" style="color: var(--active-amber);">field note</a>). The Python mirror reports 13/13. The Isabelle2024 times are the recorded run. The limits stay in the note. Schematic claim-gate receipt: not a client log.</p>
@@ -966,7 +991,7 @@
                 </details>
                 <details>
                     <summary>What does an in-system AI agent engagement produce?</summary>
-                    <p>A scoped agent identity, a least-privilege boundary, and an audit log that can survive a federal record, in the same machine-readable style as Chokmah's OSCAL component definitions. Sending, buying, deleting, and compliance status stay human-gated.</p>
+                    <p>A scoped agent identity, a least-privilege boundary, and an audit log that can survive a federal record. Sending, buying, deleting, and compliance status stay human-gated.</p>
                 </details>
                 <details>
                     <summary>Where are Chokmah research publications listed?</summary>
