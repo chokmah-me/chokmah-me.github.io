@@ -789,6 +789,28 @@
             --cadet-grey: #cbd5e1;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
+        .skip-link {
+            position: absolute;
+            left: 12px;
+            top: 8px;
+            transform: translateY(-150%);
+            background: var(--active-amber);
+            color: var(--deep-anthracite);
+            padding: 8px 12px;
+            font-weight: 700;
+            text-decoration: none;
+            z-index: 10;
+            border-radius: 4px;
+        }
+        .skip-link:focus {
+            transform: none;
+            outline: 2px solid var(--titanium-white);
+            outline-offset: 3px;
+        }
+        a:focus-visible {
+            outline: 2px solid var(--active-amber);
+            outline-offset: 3px;
+        }
         body {
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             background-color: var(--deep-anthracite);
@@ -832,8 +854,10 @@
     </style>
 </head>
 <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <div class="container">
     <nav class="site-nav"><a href="/">chokmah.me</a> / Research</nav>
+    <main id="content">
     <header>
       <h1>Research &amp; Publications</h1>
       <p class="meta">Preprints, datasets, and software by <span>Dr. Daniyel Yaacov Bilar</span>. <a href="https://orcid.org/0000-0002-9040-6914">ORCID 0000-0002-9040-6914</a>. The canonical version of record for every item is on <a href="https://zenodo.org">Zenodo</a> (registered DOI). Where an <a href="https://osf.io">OSF</a> archive node exists for an earlier dual deposit, it is linked from the entry; new works are not required to open OSF Projects (COS is retiring Projects as an active workspace). Each entry below links to the authoritative Zenodo record.</p>
@@ -1060,6 +1084,7 @@
       <p class="meta">Bilar, Daniyel Yaacov &middot; 2025-11-27 &middot; DOI: 10.5281/zenodo.17740921</p>
       <p>Structured Thoughtbase assets parsed from Van Dijk and Przybyl's Modern Java talks, for retrieval by AI coding agents rather than as a linear tutorial.</p>
     </div>
+    </main>
     <footer>
         <p>&copy; 2026 Chokmah LLC &middot;
         <a href="/">chokmah.me</a> &middot;

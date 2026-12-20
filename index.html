@@ -357,7 +357,7 @@
           "name": "Is governed capability a compliance certification?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It is advisory and workshop practice that designs authority edges, evidence labels, independent review, and claim gates. It is not a certificate and not a claim that models never err. The pilot unit is one consequential workflow, mapped end to end: an authority-edge map, a claim-gate design for that workflow, and a receipt specimen your team can run. Fee on request. See Governed capability."
+            "text": "No. It is advisory and workshop practice that designs authority edges, evidence boundaries, independent review, and claim gates. It is not a certificate and not a claim that models never err. The pilot unit is one consequential workflow, mapped end to end: an authority-edge map, a claim-gate design for that workflow, and a receipt specimen your team can run. Fee on request. See Governed capability."
           }
         },
         {
@@ -410,6 +410,24 @@
             color: var(--titanium-white);
             line-height: 1.8;
             font-size: 17px;
+        }
+        .skip-link {
+            position: absolute;
+            left: 12px;
+            top: 8px;
+            transform: translateY(-150%);
+            background: var(--active-amber);
+            color: var(--deep-anthracite);
+            padding: 8px 12px;
+            font-weight: 700;
+            text-decoration: none;
+            z-index: 10;
+            border-radius: 4px;
+        }
+        .skip-link:focus {
+            transform: none;
+            outline: 2px solid var(--titanium-white);
+            outline-offset: 3px;
         }
         .container {
             width: 100%;
@@ -576,6 +594,17 @@
             color: var(--deep-anthracite);
             text-decoration: none;
         }
+        .contact a.cta-button.secondary,
+        .contact a.cta-button.secondary:hover {
+            background: transparent;
+            color: var(--cadet-grey);
+            text-decoration: none;
+            box-shadow: none;
+        }
+        .contact a.cta-button.secondary:hover {
+            color: var(--active-amber);
+            border-color: var(--active-amber);
+        }
         .github-btn {
             display: inline-block;
             margin-top: 10px;
@@ -585,7 +614,11 @@
             text-decoration: none;
             border-radius: 20px;
             font-size: 0.9rem;
-            transition: all 0.2s ease;
+            max-width: 100%;
+            flex: 0 0 auto;
+            white-space: normal;
+            text-align: center;
+            transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
         }
         .github-btn:hover {
             border-color: var(--active-amber);
@@ -601,6 +634,16 @@
             border-color: var(--signal-amber);
             background: var(--signal-amber);
             color: var(--deep-anthracite);
+        }
+        .github-btn:focus-visible,
+        .cta-button:focus-visible,
+        .lane a:focus-visible {
+            outline: 2px solid var(--active-amber);
+            outline-offset: 3px;
+        }
+        .anchor-target:focus {
+            outline: 2px solid var(--active-amber);
+            outline-offset: 3px;
         }
         .lane-map-heading {
             font-size: 1.15rem;
@@ -780,6 +823,8 @@
         }
         @media (max-width: 600px) {
             .container { padding: 40px 20px; }
+            header nav { flex-direction: column; align-items: stretch; }
+            .github-btn { width: 100%; }
             h1 { font-size: 2rem; }
             .tagline { font-size: 1.05rem; max-width: 16rem; }
             .domain-line { font-size: 1rem; }
@@ -800,6 +845,7 @@
     </style>
 </head>
 <body>
+    <a class="skip-link" href="#offerings">Skip to offerings</a>
     <div class="container">
        <header>
             <h1>Chokmah LLC</h1>
@@ -808,8 +854,8 @@
             <ul class="standards">
                 <li><a href="#ot-ics">IEC 62443</a></li>
                 <li><a href="#nerc-cip">NERC-CIP</a></li>
-                <li><a href="#nerc-cip">OSCAL v1.1.2</a></li>
-                <li><a href="#nerc-cip">NIST SP 800-53</a></li>
+                <li><a href="#oscal-toolkit">OSCAL v1.1.2</a></li>
+                <li><a href="#nist-800-53">NIST SP 800-53</a></li>
                 <li><a href="#fusa">IEC 61508</a></li>
             </ul>
             <div class="banner-lede">
@@ -817,14 +863,16 @@
             </div>
             <p class="principal">Dr. Daniyel Yaacov Bilar · Principal · <a href="#about">Federal Court SME</a></p>
             
-            <div style="margin-top: 25px; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
-                <a href="https://cal.com/chokmah-dyb/30min" target="_blank" rel="noopener" class="github-btn book">Book a 30-min call</a>
+            <nav aria-label="Site" style="margin-top: 25px; display: flex; justify-content: center; align-items: center; gap: 15px; flex-wrap: wrap; width: 100%;">
+                <a href="mailto:info@chokmah.me" class="github-btn book">Email info@chokmah.me</a>
+                <a href="https://cal.com/chokmah-dyb/30min" target="_blank" rel="noopener" class="github-btn">Book a 30-min call</a>
                 <a href="https://dyb.mataroa.blog/" class="github-btn" target="_blank" rel="noopener">Field Notes</a>
                 <a href="/research/" class="github-btn">Research &amp; Publications</a>
                 <a href="https://github.com/chokmah-me/" class="github-btn" target="_blank" rel="noopener">GitHub</a>
-            </div>
+            </nav>
         </header>
 
+        <main id="offerings">
         <h2 class="lane-map-heading">Four offerings</h2>
         <div class="lane-map">
             <div class="lane">
@@ -907,13 +955,13 @@
     <p>Chokmah designs defense-in-depth for SCADA, DCS, and PLC environments using protocol-aware segmentation and <strong>IEC 62443</strong> practices so lateral movement inside critical segments is constrained without forcing unnecessary downtime.</p>
 
     <h3 id="nerc-cip">Automate NERC-CIP to OSCAL transformation</h3>
-    <p>Delivered January 2026: an engine converting NERC-CIP requirements into OSCAL v1.1.2 component definitions with NIST SP 800-53 mapping, 27 automated tests. Regulators and internal audit can inspect definitions plus checks instead of narrative-only write-ups; hour-saved deltas remain engagement-specific when measured.</p>
+    <p>Delivered January 2026: an engine converting NERC-CIP requirements into <span id="oscal-toolkit" class="anchor-target" tabindex="-1">OSCAL v1.1.2</span> component definitions with <span id="nist-800-53" class="anchor-target" tabindex="-1">NIST SP 800-53</span> mapping, 27 automated tests. Regulators and internal audit can inspect definitions plus checks instead of narrative-only write-ups; hour-saved deltas remain engagement-specific when measured.</p>
 
     <h3 id="fusa">Oversee industrial AI safety and functional safety (FuSA)</h3>
     <p><strong>FuSA (functional safety)</strong> oversight covers hazard analysis and logic-level verification for AI-integrated Safety Instrumented Systems (SIS) in high-hazard zones such as battery energy storage (BESS), chemical, and power. Spec-driven checks aim to keep AI-assisted operations from overriding hardware safety constraints.</p>
 
     <h3 id="memory-safe">Advise on memory-safe migration (C/C++ &rarr; Rust)</h3>
-    <p>Roughly 70% of serious vulnerabilities trace to memory-unsafe code, a legacy of C/C++ written when compute was scarce, not a fact of nature. Chokmah applies its spec-driven method here: write the formal behavior spec first, then scope and prioritize which legacy OT/ICS modules justify AI-assisted Rust migration, with an artifact trail proving behavioral equivalence. This is advisory and triage, not a full migration build-out.</p>
+    <p><a href="https://www.chromium.org/Home/chromium-security/memory-safety/" style="color: var(--active-amber);">Chromium reports</a> that about 70% of its high-severity security bugs are memory-unsafety problems in C and C++, from 912 high or critical Stable-channel bugs since 2015. That figure is about that codebase. Chokmah applies its spec-driven method here: write the formal behavior spec first, then scope and prioritize which legacy OT/ICS modules justify AI-assisted Rust migration, with an artifact trail proving behavioral equivalence. This is advisory and triage, not a full migration build-out.</p>
             <div style="margin-top: 25px; padding-top: 15px; border-top: 1px dashed rgba(245, 158, 11, 0.3); text-align: right;">
         <span style="color: var(--cadet-grey); font-size: 0.85rem; margin-right: 10px;">Deep dive:</span>
         <a href="https://dyb.mataroa.blog/blog/cue-for-safety-critical-infrastructure-validation/" target="_blank" rel="noopener" style="color: var(--active-amber); text-decoration: none; font-weight: 600; font-size: 0.95rem;">
@@ -976,7 +1024,7 @@
                 </details>
                 <details>
                     <summary>Is governed capability a compliance certification?</summary>
-                    <p>No. It is advisory and workshop practice that designs authority edges, evidence labels, independent review, and claim gates. It is not a certificate and not a claim that models never err. The pilot unit is one consequential workflow, mapped end to end: an authority-edge map, a claim-gate design for that workflow, and a receipt specimen your team can run. Fee on request. See <a href="#governed-capability" style="color: var(--active-amber);">Governed capability</a>.</p>
+                    <p>No. It is advisory and workshop practice that designs authority edges, evidence boundaries, independent review, and claim gates. It is not a certificate and not a claim that models never err. The pilot unit is one consequential workflow, mapped end to end: an authority-edge map, a claim-gate design for that workflow, and a receipt specimen your team can run. Fee on request. See <a href="#governed-capability" style="color: var(--active-amber);">Governed capability</a>.</p>
                 </details>
                 <details>
                     <summary>What does an in-system AI agent engagement produce?</summary>
@@ -999,13 +1047,16 @@
                 Each offering’s next step is email. A 30-minute Cal.com scoping call remains a secondary path for projects or cases that fit this profile.
             </p>
             <p style="margin-top: 15px;">
-                <a href="https://cal.com/chokmah-dyb/30min" target="_blank" rel="noopener" class="cta-button" style="flex: none;">Book a call</a>
+                <a href="mailto:info@chokmah.me" class="cta-button" style="flex: none;">Email info@chokmah.me</a>
+            </p>
+            <p style="margin-top: 12px;">
+                <a href="https://cal.com/chokmah-dyb/30min" target="_blank" rel="noopener" class="cta-button secondary" style="flex: none;">Book a 30-min call</a>
             </p>
             <p style="font-size: 0.9rem; margin-top: 30px; padding-top: 15px; border-top: 1px solid rgba(255,255,255,0.05);">
                 Direct channels: <a href="mailto:info@chokmah.me">info@chokmah.me</a> | GitHub: <a href="https://github.com/chokmah-me/chokmah-me.github.io" target="_blank" rel="noopener">README</a>
             </p>
         </section>
-        
+        </main>
     </div>
 </body>
 </html>
