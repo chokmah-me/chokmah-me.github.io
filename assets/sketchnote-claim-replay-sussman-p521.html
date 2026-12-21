@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Sussman P-521 replay</title><style>
+  :root { --bg:#FAF8F0; --ink:#2D2D2D; --blue:#1B4F72; --orange:#D35400; --green:#1E8449; --purple:#6C3483; --red:#C0392B; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; width:832px; background:var(--bg); color:var(--ink); font-family:"Segoe UI","Trebuchet MS",sans-serif; }
+  .page { width:832px; padding:16px 18px 14px; display:flex; flex-direction:column; gap:10px; }
+  .title { text-align:center; border-bottom:3px solid var(--blue); padding-bottom:6px; }
+  .title h1 { margin:0; font-family:Georgia,serif; font-size:24px; color:var(--blue); letter-spacing:.02em; }
+  .title .sub { margin:3px 0 0; font-size:13px; font-weight:700; }
+  .title .by { margin:2px 0 0; font-size:11px; color:#555; }
+  .motto { margin:0; text-align:center; font-family:Georgia,serif; font-style:italic; font-size:15px; color:var(--orange); font-weight:700; line-height:1.3; }
+  .row { display:flex; gap:10px; }
+  .col { flex:1; min-width:0; }
+  .box { border:2.5px solid var(--ink); border-radius:10px; padding:10px 12px; background:rgba(255,255,255,.55); }
+  .box h2 { margin:0 0 5px; font-size:12.5px; font-weight:800; letter-spacing:.04em; }
+  .box p, .box li { margin:0; font-size:13.5px; line-height:1.35; }
+  .box ul { margin:0; padding-left:16px; }
+  .box li { margin-bottom:3px; }
+  .prob { border-color:var(--blue); background:rgba(27,79,114,.08); } .prob h2 { color:var(--blue); }
+  .insight { border-color:var(--orange); background:rgba(211,84,0,.10); border-width:3px; } .insight h2 { color:var(--orange); }
+  .method { border-color:var(--green); background:rgba(30,132,73,.08); } .method h2 { color:var(--green); }
+  .math { border-color:var(--purple); background:rgba(108,52,131,.08); } .math h2 { color:var(--purple); }
+  .res { border-color:var(--orange); background:rgba(211,84,0,.07); } .res h2 { color:var(--orange); }
+  .lim { border-color:var(--red); background:rgba(192,57,43,.08); } .lim h2 { color:var(--red); }
+  .stamp-row { display:flex; gap:10px; align-items:stretch; }
+  .stamp { width:148px; flex:none; border:3px solid var(--orange); border-radius:10px; display:flex; flex-direction:column; align-items:center; justify-content:center; background:#fff; text-align:center; padding:8px; }
+  .stamp .k { font-size:11px; font-weight:800; letter-spacing:.14em; color:var(--orange); }
+  .stamp .v { font-family:Georgia,serif; font-size:22px; font-weight:700; color:var(--orange); line-height:1.05; margin-top:4px; }
+  .num { font-family:Consolas,"Courier New",monospace; font-weight:700; color:var(--purple); }
+  sup { font-size:.72em; }
+  .chips { display:flex; gap:6px; }
+  .chip { flex:1; border-radius:8px; padding:8px 6px; text-align:center; font-size:11.5px; font-weight:700; color:#fff; line-height:1.25; }
+  .chip b { display:block; font-size:13px; margin-bottom:2px; }
+  .c1 { background:#1B4F72; } .c2 { background:#1E8449; } .c3 { background:#D35400; } .c4 { background:#6C3483; }
+  .pair { display:flex; gap:8px; margin-top:6px; }
+  .side { flex:1; background:#fff; border:2px solid var(--ink); border-radius:8px; padding:7px 8px; font-size:12px; line-height:1.3; }
+  .side b { display:block; font-size:11px; letter-spacing:.04em; margin-bottom:3px; }
+  .ok b { color:var(--green); } .no b { color:var(--red); }
+  .footer { text-align:center; border-top:2.5px solid var(--blue); padding-top:6px; font-size:11px; color:#444; line-height:1.35; }
+</style></head>
+<body><div class="page">
+<header class="title">
+  <h1>P-521 CLAIM, REPLAYED</h1>
+  <p class="sub">Jacob Sussman, 17 December 2026 elliptic-curve preprint</p>
+  <p class="by">Public claim · audited 20 December 2026 · not a client engagement</p>
+</header>
+<p class="motto">Did Lean make a mistake, or did the English claim outrun the formal statement?</p>
+
+<div class="stamp-row">
+  <div class="stamp"><div class="k">VERDICT</div><div class="v">PARTIAL</div></div>
+  <div class="box insight" style="flex:1">
+    <h2>WHAT SURVIVES</h2>
+    <p>No evidence of a Lean error. No kernel replay was possible from the repository as shipped. The claim still fails as stated: a theorem named as a P-521 result states a toy inequality, and the omitted finite-field bill changed the headline on the author’s own restored table.</p>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col box prob">
+    <h2>CLAIM AS STATED</h2>
+    <p>Machine-verified Lean results, Theorems A–E. A crossover below Pollard’s rho at NIST P-521. In the author’s model, 256-bit curves stay safe. The repository later restored finite-field costs and pushed the crossover to 840–1,200 bits.</p>
+  </div>
+  <div class="col box method">
+    <h2>ARTIFACT FROZEN</h2>
+    <p>Commit <span class="num">8f8c6cfc</span> of jacobalansussman/ec-dlog-lhalf2-lean. Lean sources, repository papers, blockers note, and the .tex blockers table. Nothing later. Author not consulted.</p>
+  </div>
+</div>
+
+<div class="box method">
+  <h2>FOUR GATES</h2>
+  <div class="chips">
+    <div class="chip c1"><b>1</b>Read the Lean theorems as stated, not as named. Rebuild: not possible as shipped.</div>
+    <div class="chip c2"><b>2</b>Scan for admitted gaps and added axioms. Scans were clean.</div>
+    <div class="chip c3"><b>3</b>Recompute every load-bearing number independently.</div>
+    <div class="chip c4"><b>4</b>Compare abstract clauses with propositions, and the cost table with its arithmetic.</div>
+  </div>
+</div>
+
+<div class="box res">
+  <h2>WHAT THE REPLAY SHOWED</h2>
+  <ul>
+    <li>Idealized 256-bit floor recomputes: <span class="num">136.18</span> against rho at <span class="num">128</span>.</li>
+    <li>The P-521 theorem is an inequality on a toy cost, zero Engine A and Appendix E overhead, at <span class="num">n = 512</span>, not 521. At 521 its own bounds fail: <span class="num">200.12</span> and <span class="num">233.12</span> against “under 200” and “under 233.” Both are still below toy-model rho at <span class="num">260.5</span>.</li>
+    <li>One headline theorem proves a cost-function limit, not the plane summation algorithm in the abstract. A lemma named for a <span class="num">30×</span> improvement supports about <span class="num">20.9×</span>, by arithmetic outside Lean.</li>
+    <li>Restored finite-field and CRT costs put P-521 at <span class="num">2<sup>325</sup></span> to <span class="num">2<sup>414.8</sup></span> against rho at <span class="num">2<sup>260.5</sup></span>. The overturn stands. Linear interpolation of the table gives <span class="num">812–916</span> bits and <span class="num">1,258–1,382</span> bits, not 840–1,200. No nonlinear model is in the repo.</li>
+  </ul>
+</div>
+
+<div class="box math">
+  <h2>PROVED BY THIS REPLAY · NOT PROVED</h2>
+  <div class="pair">
+    <div class="side ok"><b>PROVED HERE</b>256-bit floor and component arithmetic. The P-521 crossover is absent from the formal statement. Restored costs place P-521 over rho in the author’s table. Each failure is tied to a named theorem or table.</div>
+    <div class="side no"><b>NOT PROVED</b>That the kernel replay passes. That the attack is sound or unsound. The exact crossover or the memory figures. Real-world curve safety, later versions, or any deployment.</div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div>Specimen verdict note · public claim · Dr. Daniyel Yaacov Bilar · Chokmah LLC</div>
+  <div>Commit 8f8c6cfc80c897c4ef254a5508946e923ea5f8da · verdict covers that commit only</div>
+</footer>
+</div></body></html>
