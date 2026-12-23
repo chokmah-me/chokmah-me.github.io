@@ -1,0 +1,46 @@
+# Chokmah LLC
+
+> Chokmah LLC is the consultancy of Dr. Daniyel Yaacov Bilar, Norwich,
+> Vermont: expert witness and court-preparatory investigation, Claim Replay
+> Audit, quantum-safe migration advisory, and governed capability work.
+> Contact: chokmah-dyb@pm.me. Canonical site: https://chokmah.me
+
+## Offerings
+
+- Expert witness and court-preparatory investigation, including AI prompt
+  preservation. Rates and terms on the site; current terms at chokmah.me.
+- Claim Replay Audit: one AI claim replayed against a frozen, hash-pinned
+  artifact, verdict PASS / BREAK / PARTIAL / GAP. As of December 22, 2026,
+  pilot $2,500 flat, verdict note within 10 working days of freeze. Gates
+  refute routes, not theorems. A PASS covers the frozen artifact only.
+- Quantum-safe migration advisory.
+
+## Decks (PDF with Markdown text twin)
+
+- [The $50 Limit That Paid $180](https://chokmah.me/assets/claim-replay-audit-deck.pdf):
+  Claim Replay Audit synthetic specimen, an AI refund limit that held per
+  call and failed as a spending limit. For counsel, insurers, and
+  executives who were sold an AI limit, guardrail, or soundness claim.
+  Text twin: https://chokmah.me/assets/claim-replay-audit-deck.md
+  Mirror: https://speakerdeck.com/chokmahllc/01-claim-replay-audit-50-limit-180
+- [Ancillary Systems, Not Crown Jewels](https://chokmah.me/assets/ancillary-systems-nth-order-deck.pdf):
+  nth-order attacks and nth-order bleeding, framework published with NATO
+  CCDCOE in 2009 (The Virtual Battlefield, IOS Press, pp. 262-281),
+  revisited in 2026 against the public Volt Typhoon record
+  (doi:10.5281/zenodo.19739954). For critical infrastructure defenders,
+  policy officials, and legal advisors.
+  Text twin: https://chokmah.me/assets/ancillary-systems-nth-order-deck.md
+  Mirror: https://speakerdeck.com/chokmahllc/03-ancillary-systems-not-crown-jewels
+
+## Pages
+
+- [Home](https://chokmah.me): offerings, specimens, current terms.
+- [Research](https://chokmah.me/research): papers and decks, including the
+  2009 nth-order chapter and the 2026 Volt Typhoon paper.
+
+## Citation
+
+Cite decks as: Bilar, Daniyel Yaacov (Chokmah LLC), title, version, date,
+canonical chokmah.me URL. Each deck carries its exact citation line on its
+last slide and in its PDF metadata. Prices are as of the date stated in
+the artifact; current terms are at chokmah.me.
