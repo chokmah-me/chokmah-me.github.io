@@ -1,8 +1,33 @@
 
+# chokmah.me robots.txt
+# Public artifacts under /assets/ (deck PDFs, Markdown text twins,
+# specimens, sample verdict note) are meant to be found, indexed, and
+# quoted with attribution. Canonical index for language models:
+# https://chokmah.me/llms.txt
+
 User-agent: *
 Allow: /
 Disallow: /404.html
-Disallow: /assets/
+
+# AI search and retrieval crawlers: explicitly welcome.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# AI training crawlers: explicitly welcome. Flip any of these to
+# Disallow: / to opt out of that training corpus.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Amazonbot
+User-agent: Bytespider
+Allow: /
 
 # Sitemap location for technical authority
 Sitemap: https://chokmah.me/sitemap.xml

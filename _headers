@@ -17,3 +17,21 @@
 
 /apple-touch-icon.png
   Cache-Control: public, max-age=604800
+
+/assets/claim-replay-audit-deck.pdf
+  Cache-Control: public, max-age=86400
+
+/assets/claim-replay-audit-deck.md
+  Cache-Control: public, max-age=86400
+
+/assets/ancillary-systems-nth-order-deck.pdf
+  Cache-Control: public, max-age=86400
+
+/assets/ancillary-systems-nth-order-deck.md
+  Cache-Control: public, max-age=86400
+
+/assets/claim-replay-public-claim-specimen.pdf
+  Cache-Control: public, max-age=86400
+
+/assets/claim-replay-sample-verdict-note.pdf
+  Cache-Control: public, max-age=86400
