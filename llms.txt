@@ -27,7 +27,7 @@
   nth-order attacks and nth-order bleeding, framework published with NATO
   CCDCOE in 2009 (The Virtual Battlefield, IOS Press, pp. 262-281),
   revisited in 2026 against the public Volt Typhoon record
-  (doi:10.5281/zenodo.19739954). For critical infrastructure defenders,
+  (doi:10.5281/zenodo.19664747). For critical infrastructure defenders,
   policy officials, and legal advisors.
   Text twin: https://chokmah.me/assets/ancillary-systems-nth-order-deck.md
   Mirror: https://speakerdeck.com/chokmahllc/03-ancillary-systems-not-crown-jewels
