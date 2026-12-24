@@ -31,6 +31,7 @@
   policy officials, and legal advisors.
   Text twin: https://chokmah.me/assets/ancillary-systems-nth-order-deck.md
   Mirror: https://speakerdeck.com/chokmahllc/03-ancillary-systems-not-crown-jewels
+  Interactive companion: Volt Typhoon Map-to-Graph nth-Order Explorer, https://chokmah-me.github.io/volt-typhoon-nth-order-explorer/
 
 ## Pages
 

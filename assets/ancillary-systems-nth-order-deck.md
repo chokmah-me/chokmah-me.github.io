@@ -2,13 +2,13 @@
 
 Nth-order attacks from 2009 to Volt Typhoon.
 
-Author: Dr. Daniyel Yaacov Bilar, Principal, Chokmah LLC, Norwich, Vermont. Date: December 23, 2026. Version 1.2.
+Author: Dr. Daniyel Yaacov Bilar, Principal, Chokmah LLC, Norwich, Vermont. Date: December 24, 2026. Version 1.3.
 Audience: For critical infrastructure defenders, policy officials, and legal advisors.
 Canonical PDF: https://chokmah.me/assets/ancillary-systems-nth-order-deck.pdf
 This text twin: https://chokmah.me/assets/ancillary-systems-nth-order-deck.md
-Cite as: Bilar, Daniyel Yaacov (Chokmah LLC). Ancillary Systems, Not Crown Jewels: nth-order attacks from 2009 to Volt Typhoon. Version 1.2, December 23, 2026. https://chokmah.me/assets/ancillary-systems-nth-order-deck.pdf
+Cite as: Bilar, Daniyel Yaacov (Chokmah LLC). Ancillary Systems, Not Crown Jewels: nth-order attacks from 2009 to Volt Typhoon. Version 1.3, December 24, 2026. https://chokmah.me/assets/ancillary-systems-nth-order-deck.pdf
 
-Nth-order bleeding: compromise of a mission-sustaining ancillary system that degrades a downstream mission owned by another organisation. Framework published with NATO CCDCOE in 2009 (The Virtual Battlefield, IOS Press, pp. 262-281), revisited in 2026 against the public Volt Typhoon record (doi:10.5281/zenodo.19664747). Public record only; no new attribution claims. Current practice at chokmah.me.
+Nth-order bleeding: compromise of a mission-sustaining ancillary system that degrades a downstream mission owned by another organisation. Framework published with NATO CCDCOE in 2009 (The Virtual Battlefield, IOS Press, pp. 262-281), revisited in 2026 against the public Volt Typhoon record (doi:10.5281/zenodo.19664747). Public record only; no new attribution claims. Current practice at chokmah.me. Interactive companion: Volt Typhoon Map-to-Graph nth-Order Explorer, https://chokmah-me.github.io/volt-typhoon-nth-order-explorer/
 
 ## Questions this deck answers
 
@@ -23,6 +23,10 @@ NATO CCDCOE, The Virtual Battlefield, IOS Press, 2009, pp. 262-281; revisited in
 ### Who is this for?
 
 Critical infrastructure defenders, policy officials, and legal advisors.
+
+### Is there an interactive version?
+
+Yes. The Volt Typhoon Map-to-Graph nth-Order Explorer at https://chokmah-me.github.io/volt-typhoon-nth-order-explorer/ is the interactive companion to the paper: it walks the map-to-graph reading in five steps, from the geographic hook to the unified response ownership split.
 
 ## Slide 1 of 11: Ancillary Systems, Not Crown Jewels
 
@@ -129,12 +133,13 @@ Nth-order attacks from 2009 to Volt Typhoon. Audience: For critical infrastructu
 - Dr. Daniyel Yaacov Bilar, Principal, Chokmah LLC, Norwich, Vermont.
 - chokmah-dyb@pm.me  |  chokmah.me
 - 2009 chapter and 2026 paper linked from chokmah.me/research.
-- Cite as: Bilar, Daniyel Yaacov (Chokmah LLC). Ancillary Systems, Not Crown Jewels: nth-order attacks from 2009 to Volt Typhoon. Version 1.2, December 23, 2026. https://chokmah.me/assets/ancillary-systems-nth-order-deck.pdf
+- Interactive explorer: https://chokmah-me.github.io/volt-typhoon-nth-order-explorer/
+- Cite as: Bilar, Daniyel Yaacov (Chokmah LLC). Ancillary Systems, Not Crown Jewels: nth-order attacks from 2009 to Volt Typhoon. Version 1.3, December 24, 2026. https://chokmah.me/assets/ancillary-systems-nth-order-deck.pdf
 
 > Expert witness, Claim Replay Audit, quantum-safe migration advisory.
 
 ---
 
-Cite as: Bilar, Daniyel Yaacov (Chokmah LLC). Ancillary Systems, Not Crown Jewels: nth-order attacks from 2009 to Volt Typhoon. Version 1.2, December 23, 2026. https://chokmah.me/assets/ancillary-systems-nth-order-deck.pdf
+Cite as: Bilar, Daniyel Yaacov (Chokmah LLC). Ancillary Systems, Not Crown Jewels: nth-order attacks from 2009 to Volt Typhoon. Version 1.3, December 24, 2026. https://chokmah.me/assets/ancillary-systems-nth-order-deck.pdf
 
 Contact: chokmah-dyb@pm.me | https://chokmah.me
