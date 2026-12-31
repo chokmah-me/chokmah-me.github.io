@@ -4,14 +4,14 @@
   <link href="https://chokmah.me/research/"/>
   <link rel="self" href="https://chokmah.me/research/feed.xml"/>
   <id>https://chokmah.me/research/</id>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2026-12-31T09:00:00Z</updated>
   <author><name>Dr. Daniyel Yaacov Bilar</name></author>
   <entry>
     <title>Quantum-Safe Migration Playbook (Strategic &amp; Operational Guide)</title>
-    <link href="https://chokmah.me/research/quantum-safe-migration-playbook-strategic-operational-guide-25819071/"/>
-    <id>https://doi.org/10.5281/zenodo.25819071</id>
-    <updated>2026-12-30T00:00:00Z</updated>
-    <summary>Version 1.3.1 (30 December 2026). Ten corpus sections, 45 fact IDs, 17 golden queries and 8 distractors. Adds §1.6 (2 December 2026 NSA advisory), §1.7 (CNSSP 15 paragraph 18), and §1.8 (EO 14412 Sec. 4(b) via OMB, excluding NSS). Cite concept DOI 10.5281/zenodo.19655681 for the always-latest edition.</summary>
+    <link href="https://chokmah.me/research/quantum-safe-migration-playbook-strategic-operational-guide-25827676/"/>
+    <id>https://doi.org/10.5281/zenodo.25827676</id>
+    <updated>2026-12-31T09:00:00Z</updated>
+    <summary>Version 1.3.2 (31 December 2026). Ten corpus sections, 46 fact IDs. A fast-follow to v1.3.1 that adds §1.9, the 30 December 2026 USG Follow-Up Joint Statement on Post Quantum Cryptography (ODNI, ONCD, NSA, CISA, and NIST; its named algorithm triage is carried as a government-view fact), a federal timeline row and provenance entry, and a golden eval query, and corrects the citation file's fact-ID count to 46. No algorithm recommendation changed. Cite concept DOI 10.5281/zenodo.19655681 for the always-latest edition.</summary>
   </entry>
   <entry>
     <title>Circular Leverage in Bank-NBFI Synthetic Risk Transfer Networks</title>
